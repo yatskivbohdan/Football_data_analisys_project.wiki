@@ -1,0 +1,4 @@
+*Створив загальну концепцію проекту
+*Прочитав статтю https://www.kdnuggets.com/2017/06/7-steps-mastering-data-preparation-python.html
+*Прочитав статтю https://appdividend.com/2018/07/23/prepare-dataset-for-machine-learning-in-python/
+*Прочитав статтю https://www.analyticsindiamag.com/get-started-preparing-data-machine-learning/ 
