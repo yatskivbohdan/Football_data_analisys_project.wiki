@@ -22,4 +22,431 @@
 
 ===Опис вхідних даних===
 Програма працюватиме з файлами формату json
+
+'''Типи запитів:'''
+
+1. Запит інформації про лігу
+
+  {
+    "id": 2003,
+    "area": {
+        "id": 2163,
+        "name": "Netherlands"
+    },
+    "name": "Eredivisie",
+    "code": null,
+    "plan": "TIER_ONE",
+    "currentSeason": {
+        "id": 4,
+        "startDate": "2017-08-11T19:00:00Z",
+        "endDate": "2018-05-20T16:45:00Z",
+        "currentMatchday": 34
+    },
+    "seasons": [
+        {
+            "id": 4,
+            "startDate": "2017-08-11T19:00:00Z",
+            "endDate": "2018-05-20T16:45:00Z",
+            "currentMatchday": 34
+        }
+    ],
+    "lastUpdated": "2018-06-05T00:17:50Z"
+}
+
+2. Запит інформації про найкращих бомбардирів
+
+  {
+    "count": 10,
+    "filters": {},
+    "competition": {
+        "id": 2019,
+        "area": {
+            "id": 2114,
+            "name": "Italy"
+        },
+        "name": "Serie A",
+        "code": "SA",
+        "plan": "TIER_ONE",
+        "lastUpdated": "2018-08-26T22:32:35Z"
+    },
+    "season": {
+        "id": 290,
+        "startDate": "2018-08-18",
+        "endDate": "2019-05-26",
+        "currentMatchday": 2,
+        "availableStages": [
+            "REGULAR_SEASON"
+        ]
+    },
+    "scorers": [
+        {
+            "player": {
+                "id": 2045,
+                "name": "Mario Mandžukić",
+                "firstName": "Mario",
+                "lastName": Mandžukić,
+                "dateOfBirth": "1986-05-21",
+                "countryOfBirth": "Croatia",
+                "nationality": "Croatia",
+                "position": "Attacker",
+                "lastUpdated": "2018-08-09T05:07:10Z"
+            },
+            "team": {
+                "id": 109,
+                "name": "Juventus FC"
+            },
+            "numberOfGoals": 2
+        },
+        {
+            "player": {
+                "id": 2105,
+                "name": "Arkadiusz Milik",
+                "firstName": "Arkadiusz",
+                "lastName": null,
+                "dateOfBirth": "1994-02-28",
+                "countryOfBirth": "Poland",
+                "nationality": "Poland",
+                "position": "Attacker",
+                "lastUpdated": "2018-08-09T05:07:09Z"
+            },
+            "team": {
+                "id": 113,
+                "name": "SSC Napoli"
+            },
+            "numberOfGoals": 2
+        },
+        ...
+
+3. Запит турнірної таблиці
+
+  {
+    "filters": {},
+    "competition": {
+        "id": 2021,
+        "area": {
+            "id": 2072,
+            "name": "England"
+        },
+        "name": "Premier League",
+        "code": "PL",
+        "plan": "TIER_ONE",
+        "lastUpdated": "2018-08-23T11:51:26Z"
+    },
+    "season": {
+        "id": 151,
+        "startDate": "2018-08-10",
+        "endDate": "2019-05-12",
+        "currentMatchday": 3,
+        "availableStages": [
+            "REGULAR_SEASON"
+        ]
+    },
+    "standings": [
+        {
+            "stage": "REGULAR_SEASON",
+            "type": "TOTAL",
+            "group": null,
+            "table": [
+                {
+                    "position": 1,
+                    "team": {
+                        "id": 65,
+                        "name": "Manchester City FC",
+                        "crestUrl": "https://upload.wikimedia.org/wikipedia/en/e/eb/Manchester_City_FC_badge.svg"
+                    },
+                    "playedGames": 2,
+                    "won": 2,
+                    "draw": 0,
+                    "lost": 0,
+                    "points": 6,
+                    "goalsFor": 8,
+                    "goalsAgainst": 1,
+                    "goalDifference": 7
+                },
+                {
+                    "position": 2,
+                    "team": {
+                        "id": 64,
+                        "name": "Liverpool FC",
+                        "crestUrl": "http://upload.wikimedia.org/wikipedia/de/0/0a/FC_Liverpool.svg"
+                    },
+                    "playedGames": 2,
+                    "won": 2,
+                    "draw": 0,
+                    "lost": 0,
+                    "points": 6,
+                    "goalsFor": 6,
+                    "goalsAgainst": 0,
+                    "goalDifference": 6
+                },
+                {
+                    "position": 3,
+                    "team": {
+                        "id": 61,
+                        "name": "Chelsea FC",
+                        "crestUrl": "http://upload.wikimedia.org/wikipedia/de/5/5c/Chelsea_crest.svg"
+                    },
+                    "playedGames": 2,
+                    "won": 2,
+                    "draw": 0,
+                    "lost": 0,
+                    "points": 6,
+                    "goalsFor": 6,
+                    "goalsAgainst": 2,
+                    "goalDifference": 4
+                },
+                ...
+4. Запит інформації про певний матч
+  
+  {
+    "head2head": {
+        "numberOfMatches": 1,
+        "totalGoals": 3,
+        "homeTeam": {
+            "wins": 0,
+            "draws": 0,
+            "losses": 1
+        },
+        "awayTeam": {
+            "wins": 1,
+            "draws": 0,
+            "losses": 0
+        }
+    },
+    "match": {
+        "id": 204950,
+        "competition": {
+            "id": 2013,
+            "name": "Série A"
+        },
+        "season": {
+            "id": 15,
+            "startDate": "2018-04-14",
+            "endDate": "2018-12-02",
+            "currentMatchday": 25,
+            "availableStages": [
+                "REGULAR_SEASON"
+            ]
+        },
+        "utcDate": "2018-08-13T23:00:00Z",
+        "status": "FINISHED",
+        "minute": null,
+        "attendance": 14640,
+        "venue": "Estadio Jornalista Mário Filho",
+        "matchday": 18,
+        "stage": "REGULAR_SEASON",
+        "group": "Regular Season",
+        "lastUpdated": "2018-08-19T20:01:26Z",
+        "homeTeam": {
+            "id": 1765,
+            "name": "Fluminense FC",
+            "coach": {
+                "id": 73229,
+                "name": "Marcelo Oliveira",
+                "countryOfBirth": "Brazil",
+                "nationality": "Brazil"
+            },
+            "captain": {
+                "id": 1068,
+                "name": "Gum",
+                "shirtNumber": 3
+            },
+            "lineup": [
+                {
+                    "id": 1083,
+                    "name": "Jádson",
+                    "position": "Midfielder",
+                    "shirtNumber": 16
+                },
+                {
+                    "id": 1078,
+                    "name": "Junior Sornoza",
+                    "position": "Midfielder",
+                    "shirtNumber": 10
+                },
+                {
+                    "id": 1238,
+                    "name": "Digão",
+                    "position": "Defender",
+                    "shirtNumber": 14
+                },
+                {
+                    "id": 1066,
+                    "name": "Júlio César",
+                    "position": "Goalkeeper",
+                    "shirtNumber": 22
+                },
+                {
+                    "id": 1451,
+                    "name": "Dutra Júnior",
+                    "position": "Midfielder",
+                    "shirtNumber": 11
+                },
+                {
+                    "id": 1085,
+                    "name": "Airton",
+                    "position": "Midfielder",
+                    "shirtNumber": 5
+                },
+                {
+                    "id": 1068,
+                    "name": "Gum",
+                    "position": "Defender",
+                    "shirtNumber": 3
+                },
+                {
+                    "id": 1073,
+                    "name": "Gilberto Júnior",
+                    "position": "Defender",
+                    "shirtNumber": 2
+                },
+                {
+                    "id": 1088,
+                    "name": "Marcos Júnior",
+                    "position": "Attacker",
+                    "shirtNumber": 35
+                },
+                {
+                    "id": 1074,
+                    "name": "Ayrton Lucas",
+                    "position": "Defender",
+                    "shirtNumber": 6
+                },
+                {
+                    "id": 1077,
+                    "name": "Pedro Santos",
+                    "position": "Midfielder",
+                    "shirtNumber": 9
+                }
+            ],
+            "bench": [
+                {
+                    "id": 2817,
+                    "name": "Bryan Cabezas",
+                    "position": "Attacker",
+                    "shirtNumber": 8
+                },
+                {
+                    "id": 1067,
+                    "name": "Rodolfo",
+                    "position": "Goalkeeper",
+                    "shirtNumber": 39
+                },
+                {
+                    "id": 42901,
+                    "name": "Luciano",
+                    "position": "Attacker",
+                    "shirtNumber": 18
+                },
+                {
+                    "id": 1075,
+                    "name": "Léo Morais",
+                    "position": "Defender",
+                    "shirtNumber": 33
+                },
+                {
+                    "id": 1087,
+                    "name": "Douglas",
+                    "position": "Midfielder",
+                    "shirtNumber": 15
+                },
+                {
+                    "id": 1091,
+                    "name": "Richard",
+                    "position": "Attacker",
+                    "shirtNumber": 25
+                },
+                {
+                    "id": 1094,
+                    "name": "João Carlos",
+                    "position": "Attacker",
+                    "shirtNumber": 29
+                },
+                {
+                    "id": 13604,
+                    "name": "Everaldo",
+                    "position": "Midfielder",
+                    "shirtNumber": 37
+                },
+                {
+                    "id": 1071,
+                    "name": "Frazan",
+                    "position": "Defender",
+                    "shirtNumber": 13
+                },
+                {
+                    "id": 1089,
+                    "name": "Matheus Alessandro",
+                    "position": "Attacker",
+                    "shirtNumber": 28
+                },
+                {
+                    "id": 11179,
+                    "name": "Joao Vitor",
+                    "position": "Defender",
+                    "shirtNumber": 40
+                },
+                {
+                    "id": 1081,
+                    "name": "Roger Ibanez",
+                    "position": "Midfielder",
+                    "shirtNumber": 41
+                }
+            ]
+        },
+        "awayTeam": {
+            "id": 6684,
+            "name": "SC Internacional",
+            "coach": {
+                "id": 11147,
+                "name": "Odair Hellmann",
+                "countryOfBirth": "Brazil",
+                "nationality": "Brazil"
+            },
+            "captain": {
+                "id": 1575,
+                "name": "Rodrigo Dourado",
+                "shirtNumber": 13
+            },
+            "lineup": [
+                {
+                    "id": 22360,
+                    "name": "Jonatan Alvez",
+                    "position": "Attacker",
+                    "shirtNumber": 86
+                },
+                ...
+                ...   
+              "goals": [
+            {
+                "minute": 23,
+                "extraTime": null,
+                "type": "REGULAR",
+                "team": {
+                    "id": 6684,
+                    "name": "SC Internacional"
+                },
+                 "scorer": {
+                    "id": 1588,
+                    "name": "Nicolás López"
+                },
+                "assist": {
+                    "id": 1575,
+                    "name": "Rodrigo Dourado"
+                },
+                ...
 ===Опис можливостей модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
+
+http.client module
+
+Даний модуль дозволяє створити зв'язок з url сторінкою та робити запити
+
+*HTTPConnection(host, port=None, [timeout, ]source_address=None, blocksize=8192) - клас, який дозволяж створити зв'язок з заданим веб-сервером
+**HTTPConnection.request(method, url, body=None, headers={}, *, encode_chunked=False) - метод класу HTTPConnection, який дозволяє зробити запит за певною url адресою
+
+JSON module
+
+Даний модуль дозволяє працювати з об'єктами формату JSON
+
+*json.loads(source) - зчитує дані з файлу формату JSON та перетворює їх у словник Python
+*dump(source, file) - записує дані з Python словника у файл формтау JSON
