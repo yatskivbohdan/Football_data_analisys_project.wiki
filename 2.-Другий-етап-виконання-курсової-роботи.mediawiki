@@ -441,9 +441,10 @@ http.client module
 
 Даний модуль дозволяє створити зв'язок з url сторінкою та робити запити
 
-*HTTPConnection(host, port=None, [timeout, ]source_address=None, blocksize=8192) - клас, який дозволяж створити зв'язок з заданим веб-сервером
+*HTTPConnection(host, port=None, [timeout, ]source_address=None, blocksize=8192) - клас, який дозволяє створити зв'язок з заданим веб-сервером
 **HTTPConnection.request(method, url, body=None, headers={}, *, encode_chunked=False) - метод класу HTTPConnection, який дозволяє зробити запит за певною url адресою
-
+**HTTPConnection.getresponse() - метод класу HTTPConnection, який дозволяє викликати раніше зроблений запит
+**HTTPConnection.read() - метод класу HTTPConnection, який дозволяє зчитувати раніше зроблений запит
 JSON module
 
 Даний модуль дозволяє працювати з об'єктами формату JSON
